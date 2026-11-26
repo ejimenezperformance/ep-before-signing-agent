@@ -1,0 +1,6 @@
+__pycache__/
+.env
+ep_signing_agent/data_raw/
+ep_signing_agent/work/
+ep_signing_agent/cards/
+.pytest_cache/

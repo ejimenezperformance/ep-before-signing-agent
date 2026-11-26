@@ -1,0 +1,7 @@
+google-adk>=2.15
+pandas
+numpy
+scipy
+matplotlib
+pyarrow
+pytest
